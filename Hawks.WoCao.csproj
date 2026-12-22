@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Hawks.WoCao.Client</AssemblyName>
+    <Version>0.1.0</Version>
+    <Managed>$(SPTRoot)/EscapeFromTarkov_Data/Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx" HintPath="$(SPTRoot)/BepInEx/core/BepInEx.dll" Private="false" />
+    <Reference Include="$(Managed)/UnityEngine.dll;$(Managed)/UnityEngine.CoreModule.dll;$(Managed)/UnityEngine.UI.dll;$(Managed)/UnityEngine.UIModule.dll;$(Managed)/UnityEngine.TextRenderingModule.dll;$(Managed)/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+</Project>
